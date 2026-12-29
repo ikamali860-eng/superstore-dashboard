@@ -32,14 +32,41 @@ The **Top 10 Products** chart is heavily skewed by a single standout performer: 
 ### Sales by State 
 <img src="Images/Sales by state.png" width="700">
 
-### Sales by Customer Segment & Heatmap
+**Description:**
+Sales by State map chart visualizes sales performance across US states using a geographical map.
+
+**Key Insights:**
+The **Sales by State** map (covering **2015/01/02 – 2018/12/30** across **All** regions) shows that revenue is heavily concentrated in just a handful of key states rather than spread evenly across the country. **California** is the undisputed leader in the darkest shade of blue, approaching or exceeding **400k+**, followed by **New York** in the **~300k** range and **Texas** in the **~150k–200k** tier. A few secondary markets—such as **Washington**, **Pennsylvania**, **Florida**, **Illinois**, **Ohio**, and **Michigan** show moderate activity, while the vast majority of the central, mountain, and southern states remain very light blue, indicating relatively low sales volume. This stark geographic skew highlights a strong reliance on a few powerhouse coastal and major metro states, suggesting that while those core markets should be protected, there is substantial untapped potential or regional barriers to investigate—across much of the U.S. interior.
+
+### Sales by Customer Segment & Sales Heatmap
 <img src="Images/Sales by customer segment & heatmap.png" width="700">
+
+**Description:** 
+- Sales by Customer Segment Analysis chart compares sales contributions across Consumer, Corporate, and Home Office customer segments.
+- Sales Heatmap chart examines sales distribution across product categories and months.
+
+**Key Insights:**
+The **Sales by Customer Segment** shows the consumer is the dominant revenue driver generating roughly **$1.15M**, the Consumer segment accounts for more than half of total sales and clearly leads the business. The Corporate sits firmly in second at around **$0.7M** (~$690k-$700k), Corporate contributes a substantial share, though still well behind Consumer. For Home Office is the smallest contributor generating roughly **$0.43M**, Home Office trails both segments significantly less than half of Consumer's volume. Therefore, a clear concentration with revenue heavily skewed toward individual buyers, there is an opportunity to evaluate whether Corporate and Home Office accounts can be expanded through targeted B2B offers or bulk-purchase incentives.
+
+The **Sales Heatmap** groups months into three broad bucket (0–5, 5–10, and 10+), and the **middle column (5–10)** is unmistakably the darkest for every single category—reaching **300k+** in **Technology** and close to **~280k–300k** in both **Office Supplies** and **Furniture**. Technology leads early and stays competitive, in the first bucket (0–5), Technology stands out at around **~270k–280k**, while Office Supplies and Furniture sit much lower near the **~190k–210k** floor. In the final bucket (10+), sales moderate across all three categories, with Technology and Furniture settling in the mid-range (~230k–250k) and Office Supplies dropping to the lighter ~210k–220k band.
 
 ### Monthly Sales Trend
 <img src="Images/Monthly sales trend.png" width="700">
 
+**Description:**
+Monthly Sales Trend analyzes monthly sales patterns to identify recurring fluctuations throughout the year.
+
+**Key Insights:**
+The chart shows an overall upward trend in monthly sales, despite noticeable fluctuations throughout the year. Sales reach their lowest point in February, before experiencing a significant increase in March. After several ups and downs, sales rise considerably from July onwards, reaching their highest level in November at approximately 270,000. However, sales decline slightly in December to around 245,000. Overall, the second half of the year demonstrates stronger sales performance than the first half, suggesting positive business growth towards the end of the year.
+
 ### Pareto Analysis (80/20 Rule)
 <img src="Images/Pareto analysis.png" width="700">
+
+**Description:**
+Pareto Analysis demonstrates the cumulative contribution of individual products to total sales.
+
+**Key Insights:**
+The Pareto Analysis reveals that product sales are unevenly distributed with a small number of products generating a significant proportion of total revenue. The Canon imageCLASS 2200 Advanced Copier stands out as the best-selling product, contributing substantially more sales than the other items. The remaining products show relatively lower and more evenly distributed sales, indicating a long-tail pattern. This suggests that the business should prioritize its top-performing products by maintaining sufficient inventory, ensuring product availability, and investing in targeted marketing strategies. At the same time, lower-performing products should be reviewed to identify opportunities for improvement, such as promotions, discounts, or product bundling. Overall, the analysis helps identify the products that have the greatest impact on revenue and supports more effective inventory and sales management.
 
 ## Objectives 
 - Track overall sales performance using key metrics (KPIs)
@@ -60,7 +87,7 @@ The **Top 10 Products** chart is heavily skewed by a single standout performer: 
 ## Interactive Filters
 - Region Filter
 - Date Range Filter
-# Advanced Analytics 
+## Advanced Analytics 
 - Customer Segment Analysis
 - Sales Heatmap (Month vs Category)
 - Monthly Sales Trend
