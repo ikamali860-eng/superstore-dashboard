@@ -4,6 +4,7 @@ Retail businesses need to monitor sales performance across regions, products, an
 ## Dashboard Preview 
 ### KPI Dashboard
 <img src="Images/KPI.png" width="700">
+
 #1. Key Performance Indicator (KPIs)
 
 **Key Metrics:**
