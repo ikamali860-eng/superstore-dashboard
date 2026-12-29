@@ -9,9 +9,9 @@ Retail businesses need to monitor sales performance across regions, products, an
 
 **Key Metrics:**
 
--**Total Sales:** $2,261,537
--**Total Orders:** 1230
--**Average Sale:** $230.77
+- **Total Sales:** $2,261,537
+- **Total Orders:** 1230
+- **Average Sale:** $230.77
 
 **Key Insight:**
 The dashboard provides a high-level overview of the store’s sales performance through three key metrics. These indicators help monitor overall revenue, order volume, and average sales value, providing a quick snapshot of business performance.
