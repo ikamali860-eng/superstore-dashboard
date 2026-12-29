@@ -4,6 +4,23 @@ Retail businesses need to monitor sales performance across regions, products, an
 ## Dashboard Preview 
 ### KPI Dashboard
 <img src="Images/KPI.png" width="700">
+#1. Key Performance Indicator (KPIs)
+
+**Key Metrics:**
+-**Total Sales:** $2,261,537
+-**Total Orders:** 1230
+-**Average Sale:** $230.77
+
+**Key Insight:**
+The dashboard provides a high-level overview of the store’s sales performance through three key metrics. These indicators help monitor overall revenue, order volume, and average sales value, providing a quick snapshot of business performance.
+
+#2. Interactive Dashboard Filters
+
+**Description:**
+The sidebar provides interactive filtering options that allow users to explore sales data based on selected regions and date ranges.
+
+**Business Value:**
+These filters enable users to perform more focused analysis, compare sales performance across different regions and time periods, and identify relevant trends without manually modifying the dataset. 
 
 ### Sales by Category & Time
 <img src="Images/Sales by category & time.png" width="700">
@@ -57,7 +74,7 @@ The **Sales Heatmap** groups months into three broad bucket (0–5, 5–10, and 
 Monthly Sales Trend analyzes monthly sales patterns to identify recurring fluctuations throughout the year.
 
 **Key Insights:**
-The chart shows an overall upward trend in monthly sales, despite noticeable fluctuations throughout the year. Sales reach their lowest point in February, before experiencing a significant increase in March. After several ups and downs, sales rise considerably from July onwards, reaching their highest level in November at approximately 270,000. However, sales decline slightly in December to around 245,000. Overall, the second half of the year demonstrates stronger sales performance than the first half, suggesting positive business growth towards the end of the year.
+The **Monthly Sales** chart shows an **overall upward trend** in monthly sales, despite noticeable fluctuations throughout the year. Sales reach their lowest point in February, before experiencing a significant increase in March. After several ups and downs, sales rise considerably from July onwards, reaching their highest level in November at approximately **270,000**. However, sales decline slightly in December to around **245,000**. Overall, the second half of the year demonstrates stronger sales performance than the first half, suggesting positive business growth towards the end of the year.
 
 ### Pareto Analysis (80/20 Rule)
 <img src="Images/Pareto analysis.png" width="700">
@@ -66,7 +83,7 @@ The chart shows an overall upward trend in monthly sales, despite noticeable flu
 Pareto Analysis demonstrates the cumulative contribution of individual products to total sales.
 
 **Key Insights:**
-The Pareto Analysis reveals that product sales are unevenly distributed with a small number of products generating a significant proportion of total revenue. The Canon imageCLASS 2200 Advanced Copier stands out as the best-selling product, contributing substantially more sales than the other items. The remaining products show relatively lower and more evenly distributed sales, indicating a long-tail pattern. This suggests that the business should prioritize its top-performing products by maintaining sufficient inventory, ensuring product availability, and investing in targeted marketing strategies. At the same time, lower-performing products should be reviewed to identify opportunities for improvement, such as promotions, discounts, or product bundling. Overall, the analysis helps identify the products that have the greatest impact on revenue and supports more effective inventory and sales management.
+The **Pareto Analysis** reveals that product sales are unevenly distributed with a small number of products generating a significant proportion of total revenue. **The Canon imageCLASS 2200 Advanced Copier** stands out as the **best-selling product**, contributing substantially more sales than the other items. The remaining products show relatively lower and more evenly distributed sales, indicating a long-tail pattern. This suggests that the business should prioritize its top-performing products by maintaining sufficient inventory, ensuring product availability, and investing in targeted marketing strategies. At the same time, lower-performing products should be reviewed to identify opportunities for improvement, such as promotions, discounts, or product bundling. Overall, the analysis helps identify the products that have the greatest impact on revenue and supports more effective inventory and sales management.
 
 ## Objectives 
 - Track overall sales performance using key metrics (KPIs)
