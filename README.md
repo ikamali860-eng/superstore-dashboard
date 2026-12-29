@@ -7,9 +7,11 @@ Retail businesses need to monitor sales performance across regions, products, an
 
 ### Sales by Category & Time
 <img src="Images/Sales by category & time.png" width="700">
+
 # Description 
 - Sales by Category chart analyzes the distribution across the three main product categories: Furniture, Office Supplies, and Technologies.
 - Sales over time identify trends, fluctuations, and potential seasonal patterns.
+
 # Insight 
 For Sales by Category, Technology leads overall revenue sitting above 800k (roughly ~830k-840k), it outperforms the other two categories. Tighter competition between Furniture and Office Supplies, both sit in ~700k-740k band, with Furniture slightly ahead of Office Supplies. Furthermore, no single category dominates to the point of making others negligible, all three contribute substantial volume, so growth levers can work across the catalog while prioritizing higher-ticker Technology items. Therefore this is a relatively balanced mix.
 The Sales Over Time chart reveals a highly volatile, event-driven revenue pattern rather than a smooth, steady trend. Because sales are plotted at a granular daily order level, the vast majority of activity clusters tightly between 0 and 5k, creating a dense baseline punctuated by sharp, isolated outliers. The most dramatic peak occurs early in the timeline, surging to roughly 28k, followed by secondary major spikes of around 18-19k in early 2017 and several 12-15k bursts scattered between 2016 and 2018. While these recurring high-value peaks suggest the presence of occasional bulk of orders, promotions, or seasonal surges, the high frequency of noise make it difficult to determine whether the underlying baseline sales are actually growing or remaining flat over time.
