@@ -8,6 +8,7 @@ Retail businesses need to monitor sales performance across regions, products, an
 # 1. Key Performance Indicator (KPIs)
 
 **Key Metrics:**
+
 -**Total Sales:** $2,261,537
 -**Total Orders:** 1230
 -**Average Sale:** $230.77
