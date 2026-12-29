@@ -5,7 +5,7 @@ Retail businesses need to monitor sales performance across regions, products, an
 ### KPI Dashboard
 <img src="Images/KPI.png" width="700">
 
-#1. Key Performance Indicator (KPIs)
+# 1. Key Performance Indicator (KPIs)
 
 **Key Metrics:**
 -**Total Sales:** $2,261,537
@@ -15,7 +15,7 @@ Retail businesses need to monitor sales performance across regions, products, an
 **Key Insight:**
 The dashboard provides a high-level overview of the store’s sales performance through three key metrics. These indicators help monitor overall revenue, order volume, and average sales value, providing a quick snapshot of business performance.
 
-#2. Interactive Dashboard Filters
+# 2. Interactive Dashboard Filters
 
 **Description:**
 The sidebar provides interactive filtering options that allow users to explore sales data based on selected regions and date ranges.
